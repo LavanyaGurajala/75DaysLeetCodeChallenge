@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/1844-replace-all-digits-with-characters) |
 ## Divide and Conquer
 |  |
 | ------- |

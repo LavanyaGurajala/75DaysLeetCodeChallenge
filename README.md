@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/1844-replace-all-digits-with-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/LavanyaGurajala/75DaysLeetCodeChallenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
